@@ -1,8 +1,9 @@
 name: Purge Actions Storage
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
+  push:
+    paths:
+      - '.github/workflows/purge-actions-storage.yml'
 
 permissions:
   actions: write
